@@ -1,0 +1,14 @@
+CRITICAL - 2026-05-04 09:20:20 --> CodeIgniter\Database\Exceptions\DataException: There is no data to insert.
+[Method: POST, Route: start]
+in SYSTEMPATH\BaseModel.php on line 824.
+ 1 SYSTEMPATH\BaseModel.php(824): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('insert')
+ 2 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([], true)
+ 3 APPPATH\Models\MasterModel.php(172): CodeIgniter\Model->insert([...])
+ 4 APPPATH\Models\MasterModel.php(77): App\Models\MasterModel->crawlPage('https://icareusolutions.com/', '0')
+ 5 APPPATH\Controllers\AuditController.php(23): App\Models\MasterModel->startCrawl('https://icareusolutions.com/', '2')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditController->start()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
